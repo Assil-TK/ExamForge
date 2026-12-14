@@ -28,7 +28,8 @@ st.set_page_config(page_title="ExamForge AI", page_icon=":material/school:", lay
 def notebook():
     """Run the code cells of the notebook that only DEFINE things (settings and functions).
     We stop at the heading "# Run the project", so nothing is trained or generated here."""
-    found = sorted(glob.glob("ExamForge*.ipynb"))
+    # The final team notebook first; old experiment notebooks are ignored.
+    found = sorted(glob.glob("ExamForge_final*.ipynb")) or sorted(glob.glob("ExamForge*.ipynb"))
     path = os.environ.get("EXAMFORGE_NB") or (found[-1] if found else None)
     if not path:
         st.error("ExamForge is not installed correctly: start the app from the project folder.",
@@ -108,6 +109,12 @@ if go:
     except SystemExit:                   # the notebook stops with a message when no text is found
         st.error("No text could be read from this file. Scanned slides (pictures) are not supported.",
                  icon=":material/error:")
+    except Exception as error:           # e.g. the GPU is still busy with the notebook
+        if "out of memory" in str(error).lower():
+            st.error("The server is busy. Please try again in a moment, or ask for fewer questions.",
+                     icon=":material/error:")
+        else:
+            raise
 
 questions = st.session_state.get("quiz")
 if questions is not None:
