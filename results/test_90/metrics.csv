@@ -1,0 +1,15 @@
+metric,base,sft,bon,sft+bon
+unique_question_rate,0.676,0.918,0.562,0.958
+answer_position_balance,0.815,0.982,0.804,0.968
+mean_pairwise_similarity,0.846,0.555,0.696,0.511
+exactly_one_correct_rate,0.953,0.913,0.547,0.933
+masked_answer_correctness,0.893,0.738,0.522,0.889
+answerability_rate,1.000,0.956,0.562,0.958
+grounding_rate,0.973,0.867,0.551,0.920
+distractor_relevance,0.745,0.739,0.765,0.768
+distractor_plausibility,0.227,0.221,0.208,0.196
+question_quality_1_to_5,4.878,4.673,4.901,4.817
+option_length_imbalance,0.312,0.289,0.322,0.302
+valid_json_rate,1.000,1.000,0.562,0.958
+valid_answer_index_rate,1.000,1.000,0.562,0.958
+extra_seconds_per_passage,1.322,2.092,5.371,6.818

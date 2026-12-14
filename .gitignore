@@ -1,0 +1,8 @@
+data/
+outputs/
+outputs_mcq/
+results_smoke/
+results/**/*.jsonl
+*.pdf
+__pycache__/
+.ipynb_checkpoints/
