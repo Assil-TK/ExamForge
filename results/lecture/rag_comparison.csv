@@ -1,0 +1,15 @@
+metric,without_rag,with_rag
+unique_question_rate,1.000,1.000
+answer_position_balance,0.880,0.743
+mean_pairwise_similarity,0.303,0.195
+exactly_one_correct_rate,1.000,1.000
+masked_answer_correctness,0.800,1.000
+answerability_rate,1.000,1.000
+grounding_rate,0.700,1.000
+distractor_relevance,0.633,0.800
+distractor_plausibility,0.367,0.133
+question_quality_1_to_5,4.100,4.800
+option_length_imbalance,0.142,0.133
+valid_json_rate,1.000,1.000
+valid_answer_index_rate,1.000,1.000
+share_of_lecture_used,0.369,0.344
